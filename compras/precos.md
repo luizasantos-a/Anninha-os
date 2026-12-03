@@ -7,3 +7,4 @@
 | Guardanapo Econopel 30×30 c/50 | 2026-12-03 | Assaí Roberto Freire | pacote | 3,85 varejo / 3,30 a partir de 3 | etiqueta |
 | Absorvente Intimus Gel Noite c/abas c/45 | 2026-12-03 | Assaí Roberto Freire | pacote | 27,90 (0,62/un) | etiqueta |
 | Absorvente Sym Noite&Dia c/abas c/30 | 2026-12-03 | Assaí Roberto Freire | pacote | 18,50 (0,61/un) | etiqueta |
+| Sabonete Francis | 2026-12-03 | Assaí Roberto Freire | un | 3,95 | ditado |
