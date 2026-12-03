@@ -10,5 +10,6 @@ Meta: R$ 400 · Teto: R$ 500 · Prioridade: café da manhã e almoço; 1 proteí
 | 3 | Guardanapo de papel (Econopel) 30×30 c/50 | limpeza | 1 | pacote | 3,85 | 3,85 |
 | 4 | Absorvente noturno (Intimus Gel Noite c/abas) c/45 | higiene | 1 | pacote | 27,90 | 27,90 |
 | 5 | Sabonete Francis (jasmim e baunilha; orquídea e quartzo) | higiene | 2 | un | 3,95 | 7,90 |
+| 6 | Desodorante Rexona | higiene | 1 | un | 17,69 | 17,69 |
 
-**Total parcial:** R$ 47,82
+**Total parcial:** R$ 65,51
