@@ -13,5 +13,6 @@ Meta: R$ 400 · Teto: R$ 500 · Prioridade: café da manhã e almoço; 1 proteí
 | 6 | Desodorante Herbíssimo (trocou o Rexona de 17,69) | higiene | 1 | un | 8,99 | 8,99 |
 | 7 | Vanish barra (tira-manchas) | limpeza | 1 | un | 7,99 | 7,99 |
 | 8 | Sabão em pó Sonho 400 g | limpeza | 2 | pacote | 2,19 | 4,38 |
+| 9 | Petisco gato Dreamies frango 40 g | pet | 1 | un | 6,79 | 6,79 |
 
-**Total parcial:** R$ 69,18
+**Total parcial:** R$ 75,97

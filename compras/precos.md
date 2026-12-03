@@ -15,3 +15,4 @@
 | Lava-roupas Becker 3 L | 2026-12-03 | Assaí Roberto Freire | un | 22,49 (0,75/lavagem, 30 lav.) | ditado |
 | Lava-roupas Guarani Ação Total 3 L | 2026-12-03 | Assaí Roberto Freire | un | 18,19 | ditado |
 | Omo concentrado 900 ml | 2026-12-03 | Assaí Roberto Freire | un | 10,90 (0,91/lavagem, 12 lav.) | ditado |
+| Dreamies frango 40 g | 2026-12-03 | Assaí Roberto Freire | un | 6,79 varejo / 5,90 a partir de 3 | etiqueta |
