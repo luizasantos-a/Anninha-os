@@ -1,9 +1,13 @@
 # Compra 03/12/2026 — Assaí Atacadista (Roberto Freire)
 
 Status: em andamento (ditado no corredor; conferir com o cupom)
+Meta: R$ 400 · Teto: R$ 500 · Prioridade: café da manhã e almoço; 1 proteína por semana (4–5 semanas)
 
 | # | Item | Categoria | Qtd | Un | Preço un. | Total |
 |---|---|---|---|---|---|---|
 | 1 | Flocão de milho (cuscuz) | café da manhã | 2 | pacote | 1,39 | 2,78 |
+| 2 | Papel toalha (Social Clean) 2 rolos × 50 folhas | limpeza | 1 | pacote | 5,39 | 5,39 |
+| 3 | Guardanapo de papel (Econopel) 30×30 c/50 | limpeza | 1 | pacote | 3,85 | 3,85 |
+| 4 | Absorvente noturno (Intimus Gel Noite c/abas) c/45 | higiene | 1 | pacote | 27,90 | 27,90 |
 
-**Total parcial:** R$ 2,78
+**Total parcial:** R$ 39,92
