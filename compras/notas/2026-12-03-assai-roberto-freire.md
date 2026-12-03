@@ -11,5 +11,6 @@ Meta: R$ 400 · Teto: R$ 500 · Prioridade: café da manhã e almoço; 1 proteí
 | 4 | Absorvente noturno (Intimus Gel Noite c/abas) c/45 | higiene | 1 | pacote | 27,90 | 27,90 |
 | 5 | Sabonete Francis (jasmim e baunilha; orquídea e quartzo) | higiene | 2 | un | 3,95 | 7,90 |
 | 6 | Desodorante Herbíssimo (trocou o Rexona de 17,69) | higiene | 1 | un | 8,99 | 8,99 |
+| 7 | Vanish barra (tira-manchas) | limpeza | 1 | un | 7,99 | 7,99 |
 
-**Total parcial:** R$ 56,81
+**Total parcial:** R$ 64,80 (sabão Sonho 400 g 2,19/un: qtd pendente)
