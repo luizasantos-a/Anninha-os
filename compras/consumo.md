@@ -35,10 +35,10 @@ Registrar quando um item acaba. Duração = data em que acabou − data da compr
 | Requeijão Clan light 200g | 2026-12-03 | 1 un | | |
 | Molho de tomate Pomarola 300g | 2026-12-03 | 2 un | | |
 | Amendoim japonês Yoki | 2026-12-03 | 1 un | | |
-| Manteiga D Sertão 200g (B MANT, conferir) | 2026-12-03 | 1 un | | |
+| Manteiga D Sertão 200g | 2026-12-03 | 1 un | | |
 | Creme de leite CCGL 200g leve | 2026-12-03 | 3 un | | |
 | Pimenta-do-reino Kitano 50g | 2026-12-03 | 1 un | | |
-| Goiaba 150g (L GOIABA NECI, conferir) | 2026-12-03 | 2 un | | |
+| Doce de goiaba Neci 150g | 2026-12-03 | 2 un | | |
 | Flocão nordestino 500g | 2026-12-03 | 2 pct | | |
 | Macarrão Fortaleza 400g | 2026-12-03 | 1 un | | |
 | Doce de caju Dantas 250g | 2026-12-03 | 1 un | | |
@@ -57,7 +57,7 @@ Registrar quando um item acaba. Duração = data em que acabou − data da compr
 | Azeitona verde Fértil 120g | 2026-12-03 | 1 un | | |
 | Milho de pipoca Dona Clara 400g | 2026-12-03 | 1 un | | |
 | Maionese Hellmann's bacon 335g | 2026-12-03 | 1 un | | |
-| Dueto Predilecta pouch 170g | 2026-12-03 | 2 un | | |
+| Dueto milho e ervilha Predilecta 170g | 2026-12-03 | 2 un | | |
 | Coco seco | 2026-12-03 | 0,589 kg | | |
 | Abacaxi | 2026-12-03 | 1 un | | |
 | Alho a granel | 2026-12-03 | 0,075 kg | | |

@@ -34,10 +34,10 @@
 | Requeijão Clan light 200g | 2026-12-03 | Assaí Roberto Freire | 1 | un | 6,99 | cupom |
 | Molho de tomate Pomarola 300g | 2026-12-03 | Assaí Roberto Freire | 2 | un | 4,99 | cupom |
 | Amendoim japonês Yoki | 2026-12-03 | Assaí Roberto Freire | 1 | un | 20,89 | cupom |
-| Manteiga D Sertão 200g (B MANT, conferir) | 2026-12-03 | Assaí Roberto Freire | 1 | un | 4,89 | cupom |
+| Manteiga D Sertão 200g | 2026-12-03 | Assaí Roberto Freire | 1 | un | 4,89 | cupom |
 | Creme de leite CCGL 200g leve | 2026-12-03 | Assaí Roberto Freire | 3 | un | 3,09 | cupom |
 | Pimenta-do-reino Kitano 50g | 2026-12-03 | Assaí Roberto Freire | 1 | un | 9,35 | cupom |
-| Goiaba 150g (L GOIABA NECI, conferir) | 2026-12-03 | Assaí Roberto Freire | 2 | un | 4,49 | cupom |
+| Doce de goiaba Neci 150g | 2026-12-03 | Assaí Roberto Freire | 2 | un | 4,49 | cupom |
 | Flocão nordestino 500g | 2026-12-03 | Assaí Roberto Freire | 2 | pct | 1,39 | cupom |
 | Macarrão Fortaleza 400g | 2026-12-03 | Assaí Roberto Freire | 1 | un | 4,79 | cupom |
 | Doce de caju Dantas 250g | 2026-12-03 | Assaí Roberto Freire | 1 | un | 5,95 | cupom |
@@ -56,7 +56,7 @@
 | Azeitona verde Fértil 120g | 2026-12-03 | Assaí Roberto Freire | 1 | un | 6,49 | cupom |
 | Milho de pipoca Dona Clara 400g | 2026-12-03 | Assaí Roberto Freire | 1 | un | 3,99 | cupom |
 | Maionese Hellmann's bacon 335g | 2026-12-03 | Assaí Roberto Freire | 1 | un | 16,89 | cupom |
-| Dueto Predilecta pouch 170g | 2026-12-03 | Assaí Roberto Freire | 2 | un | 3,79 | cupom |
+| Dueto milho e ervilha Predilecta 170g | 2026-12-03 | Assaí Roberto Freire | 2 | un | 3,79 | cupom |
 | Coco seco | 2026-12-03 | Assaí Roberto Freire | 0,589 | kg | 7,69 | cupom |
 | Abacaxi | 2026-12-03 | Assaí Roberto Freire | 1 | un | 2,99 | cupom |
 | Alho a granel | 2026-12-03 | Assaí Roberto Freire | 0,075 | kg | 19,89 | cupom |

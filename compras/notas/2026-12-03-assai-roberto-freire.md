@@ -14,8 +14,8 @@ Meta: R$ 400 · Teto: R$ 500 · **Pago: R$ 582,18** → 82,18 acima do teto, 182
 | limpeza | 49,17 | 8% |
 | beliscos | 45,67 | 8% |
 | higiene | 44,79 | 8% |
-| doces/sobremesa | 43,46 | 7% |
-| almoço/janta (base) | 28,24 | 5% |
+| doces/sobremesa | 35,88 | 6% |
+| almoço/janta (base) | 35,82 | 6% |
 | pet | 6,79 | 1% |
 | **Total** | **582,18** | |
 
@@ -56,10 +56,10 @@ Bruto 594,06 − descontos 11,88 = 582,18 · 73 linhas no cupom
 | 30 | Requeijão Clan light 200g | laticínios | 1 | un | 6,99 | 6,99 |  |
 | 31 | Molho de tomate Pomarola 300g | almoço/janta (base) | 2 | un | 4,99 | 9,98 |  |
 | 32 | Amendoim japonês Yoki | beliscos | 1 | un | 20,89 | 20,89 |  |
-| 33 | Manteiga D Sertão 200g (B MANT, conferir) | café da manhã | 1 | un | 4,89 | 4,89 |  |
+| 33 | Manteiga D Sertão 200g | café da manhã | 1 | un | 4,89 | 4,89 |  |
 | 34 | Creme de leite CCGL 200g leve | doces/sobremesa | 3 | un | 3,09 | 9,27 | 0,30 |
 | 35 | Pimenta-do-reino Kitano 50g | temperos | 1 | un | 9,35 | 9,35 |  |
-| 36 | Goiaba 150g (L GOIABA NECI, conferir) | doces/sobremesa | 2 | un | 4,49 | 8,98 |  |
+| 36 | Doce de goiaba Neci 150g | doces/sobremesa | 2 | un | 4,49 | 8,98 |  |
 | 37 | Flocão nordestino 500g | café da manhã | 2 | pct | 1,39 | 2,78 |  |
 | 38 | Macarrão Fortaleza 400g | almoço/janta (base) | 1 | un | 4,79 | 4,79 |  |
 | 39 | Doce de caju Dantas 250g | doces/sobremesa | 1 | un | 5,95 | 5,95 |  |
@@ -78,7 +78,7 @@ Bruto 594,06 − descontos 11,88 = 582,18 · 73 linhas no cupom
 | 52 | Azeitona verde Fértil 120g | temperos | 1 | un | 6,49 | 6,49 |  |
 | 53 | Milho de pipoca Dona Clara 400g | beliscos | 1 | un | 3,99 | 3,99 |  |
 | 54 | Maionese Hellmann's bacon 335g | temperos | 1 | un | 16,89 | 16,89 | 5,99 |
-| 55 | Dueto Predilecta pouch 170g | doces/sobremesa | 2 | un | 3,79 | 7,58 |  |
+| 55 | Dueto milho e ervilha Predilecta 170g | almoço/janta (base) | 2 | un | 3,79 | 7,58 |  |
 | 56 | Coco seco | hortifruti | 0,589 | kg | 7,69 | 4,53 |  |
 | 57 | Abacaxi | hortifruti | 1 | un | 2,99 | 2,99 |  |
 | 58 | Alho a granel | hortifruti | 0,075 | kg | 19,89 | 1,49 |  |
@@ -100,6 +100,5 @@ Bruto 594,06 − descontos 11,88 = 582,18 · 73 linhas no cupom
 
 ## Observações
 - Ditado no corredor até o item Dreamies (R$ 75,97); o resto foi lido do cupom.
-- Não entrou arroz nem feijão nesta compra (conferir se havia em casa).
-- Itens com "conferir": nome abreviado no cupom; confirmar com a Anna.
+- Arroz e feijão: já havia em casa (não entraram nesta compra).
 - Mussarela: duas peças a granel; peso ilegível na foto, valem os totais.
