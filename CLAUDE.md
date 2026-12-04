@@ -1,4 +1,4 @@
-# anna-os — vida pessoal da Anna
+# Anninha-os — vida pessoal da Anna
 
 Repositório pessoal da Anna Luiza Santos (Aninha). Separado do `sucuarana-os` (estúdio).
 Leia este arquivo e `compras/CONTEXTO.md` antes de qualquer tarefa de compras.
